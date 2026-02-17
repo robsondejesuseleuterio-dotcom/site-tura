@@ -1,0 +1,2 @@
+Pasta criada para armazenar o vídeo de fundo.
+Coloque o arquivo de vídeo aqui com o nome: video-fundo.mp4

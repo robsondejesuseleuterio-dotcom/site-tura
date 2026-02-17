@@ -1,0 +1,8 @@
+
+{
+  "name": "MARI&JUNIOR Arquitetura e Construção",
+  "description": "Portal de excelência em arquitetura, engenharia e execução de obras de alto padrão.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

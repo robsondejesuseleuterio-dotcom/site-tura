@@ -1,0 +1,15 @@
+--- VERSAO DO GIT --- 
+'git' n∆o Ç reconhecido como um comando interno
+ou externo, um programa oper†vel ou um arquivo em lotes.
+ 
+--- STATUS --- 
+'git' n∆o Ç reconhecido como um comando interno
+ou externo, um programa oper†vel ou um arquivo em lotes.
+ 
+--- REMOTE --- 
+'git' n∆o Ç reconhecido como um comando interno
+ou externo, um programa oper†vel ou um arquivo em lotes.
+ 
+--- TENTATIVA DE PUSH --- 
+'git' n∆o Ç reconhecido como um comando interno
+ou externo, um programa oper†vel ou um arquivo em lotes.
